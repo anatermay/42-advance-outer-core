@@ -4,6 +4,3 @@
 [submodule "R0607P-web/0_camagru"]
 	path = R0607P-web/0_camagru
 	url = git@github.com:anatermay/camagru.git
-[submodule "camagru"]
-	path = camagru
-	url = git@github.com:anatermay/camagru.git
