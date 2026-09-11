@@ -1,3 +1,6 @@
 [submodule "R0600P-mobile/42-piscine-mobile"]
 	path = R0600P-mobile/42-piscine-mobile
 	url = git@github.com:anatermay/42-piscine-mobile.git
+[submodule "R0607P-web/0_camagru"]
+	path = R0607P-web/0_camagru
+	url = git@github.com:anatermay/camagru.git
