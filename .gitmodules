@@ -4,3 +4,6 @@
 [submodule "R0607P-web/0_camagru"]
 	path = R0607P-web/0_camagru
 	url = git@github.com:anatermay/camagru.git
+[submodule "R0007P-artificial-intelligence/PiscinePedago/DataScience"]
+	path = R0007P-artificial-intelligence/PiscinePedago/DataScience
+	url = git@github.com:anatermay/42-piscine-pedago-data-science.git
