@@ -7,3 +7,6 @@
 [submodule "R0007P-artificial-intelligence/PiscinePedago/DataScience"]
 	path = R0007P-artificial-intelligence/PiscinePedago/DataScience
 	url = git@github.com:anatermay/42-piscine-pedago-data-science.git
+[submodule "R0607S-security/LIBASM"]
+	path = R0607S-security/LIBASM
+	url = git@github.com:anatermay/LIBASM.git
