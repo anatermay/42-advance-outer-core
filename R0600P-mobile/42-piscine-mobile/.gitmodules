@@ -1,0 +1,18 @@
+[submodule "mobileModule01"]
+	path = mobileModule01
+	url = git@github.com:anatermay/mobileModule01.git
+[submodule "mobileModule00"]
+	path = mobileModule00
+	url = git@github.com:anatermay/mobileModule00.git
+[submodule "mobileModule02"]
+	path = mobileModule02
+	url = git@github.com:anatermay/mobileModule02.git
+[submodule "mobileModule05"]
+	path = mobileModule05
+	url = git@github.com:anatermay/mobileModule05.git
+[submodule "mobileModule04"]
+	path = mobileModule04
+	url = git@github.com:anatermay/mobileModule04.git
+[submodule "mobileModule03"]
+	path = mobileModule03
+	url = git@github.com:anatermay/mobileModule03.git
